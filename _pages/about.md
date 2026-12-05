@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Computational Neuroscience Postdoctoral Fellow <a href='https://www.felskylab.com/'>Whole Person and Population Modelling Lab</a>.
+subtitle: Scientific Associate at the <a href='https://www.felskylab.com/'>Whole Person and Population Modelling Lab</a>.
 
 profile:
   align: right
@@ -21,7 +21,7 @@ I am a computational neuroscientist interested in the interface between neurosci
 
 I am currently building a model on energy regulation and how it can affect various aspects of neural activity, aging, and other possible symptoms of mental health disorders. My other research interests span computational neuroscience, healthcare informatics, and deep learning.
 
-Originally from Alexandria, Egypt, I left as an electrical engineer in 2012 and have been traversing through different countries in search for good science and good human beings. I did my graduate studies in <a href='https://www.oist.jp/'>OIST</a> (MSc.) and <a href='https://kamitani-lab.ist.i.kyoto-u.ac.jp/'>Kyoto University</a> (PhD under the supervision of Prof. Yuki Kamitani). Before moving into Canada, I completed a Postdoc in <a href='https://www.wustl.edu/'>Washington University in St. Louis</a>.
+Originally from Alexandria, Egypt, I left as an electrical engineer in 2012 and have been traversing through different countries in search for good science and good human beings. I did my graduate studies at <a href='https://www.oist.jp/'>OIST</a> (MSc.) and <a href='https://kamitani-lab.ist.i.kyoto-u.ac.jp/'>Kyoto University</a> (PhD under the supervision of Prof. Yuki Kamitani). Before moving into Canada, I completed a Postdoc at <a href='https://www.wustl.edu/'>Washington University in St. Louis</a>.
 
 When I'm not sciencing, I am either reading, playing sports (currently interested in calisthenics and bouldering but these can change anytime), <a href='travel'>travelling</a> (visas permitting), walking and listening to music, or searching for a new fun activity.
 
